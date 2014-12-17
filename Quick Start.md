@@ -9,7 +9,6 @@ Add the following lines to your `BuildConfig.groovy`:
 
     plugins {
         compile "com.github.vaadin-for-grails:vaadin-core:2.1-SNAPSHOT"
-        compile "com.github.vaadin-for-grails:vaadin-builders:1.0-SNAPSHOT"
     }
 
 Now run `grails compile`. This will download and install the plugins.
@@ -25,4 +24,7 @@ A file called `VaadinConfig.groovy` will automatically be created if it doesn't 
         }
     }
 
+### Run the Grails App
+
+    http://localhost:8080/my-vaadin-app/vaadin
 
