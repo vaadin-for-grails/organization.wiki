@@ -35,6 +35,19 @@ A file called `VaadinConfig.groovy` will automatically be created if it doesn't 
         }
     }
 
+### Map a URI fragment to your View
+
+            "/vaadin" {
+                ui = "default"
+                theme = "valo"
+                fragments {
+                    "index" {
+                        view = "some"
+                    }
+                }
+            }
+
+
 
 ### Run the Grails (Vaadin) App
 Run the grails app with `grails run-app` and go to:
