@@ -25,6 +25,7 @@ A file called `VaadinConfig.groovy` will automatically be created if it doesn't 
     }
 
 ### Run the Grails (Vaadin) App
+Run the grails app with `grails run-app` and go to:
 
     http://localhost:8080/my-vaadin-app/vaadin
 
