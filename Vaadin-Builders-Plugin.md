@@ -4,6 +4,7 @@ The Vaadin Builders Plugin provides classes for easily build Vaadin component tr
 This Plugin depends on [[Vaadin Core Plugin]].
 
 Add the following lines to your `BuildConfig.groovy`.
+
     plugins {
         compile "com.github.vaadin-for-grails:vaadin-builders:1.0-SNAPSHOT"
     }
