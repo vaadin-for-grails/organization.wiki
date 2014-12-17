@@ -13,6 +13,7 @@ Add the following lines to your `BuildConfig.groovy`:
     }
 
 Now run `grails compile`. This will download and install the plugins.
+
 A file called `VaadinConfig.groovy` will automatically be created if it doesn't exist:
 
     vaadin {
