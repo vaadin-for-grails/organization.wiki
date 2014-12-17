@@ -17,4 +17,5 @@ Vaadin for Grails is a collection of Grails Plugins which allows building Web Ap
 * [[Vaadin Spring Security Plugin]]
 
 ## Topics
+* A 5 Minute [[Quickstart]] Tutorial
 * How to use [[Widgetsets]] and Vaadin Add-Ons
