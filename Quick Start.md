@@ -29,3 +29,4 @@ Run the grails app with `grails run-app` and go to:
 
     http://localhost:8080/my-vaadin-app/vaadin
 
+Done.
