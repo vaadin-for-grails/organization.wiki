@@ -1,6 +1,6 @@
 If you're new to Grails, have a look at [Quick Start](https://grails.org/Quick+Start) for Grails first!
 
-### Link the Vaadin for Grails Plugins
+### Install the Plugins
 Add the following lines to your `BuildConfig.groovy`:
 
     repositories {
