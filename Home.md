@@ -10,7 +10,8 @@ Vaadin for Grails is a collection of Grails Plugins which allows building Web Ap
 * GORM databinding and validation
 * Building component trees with Groovy Builders
 
-
+## Topics
+* How to use [[Widgetsets]] and Vaadin Add-Ons
 
 ## Vaadin Core Plugin
 [[uis_and_views.png]]
