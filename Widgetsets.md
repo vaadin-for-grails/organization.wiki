@@ -1,4 +1,3 @@
-# Widgetsets
 If you want to use Plugins from the Vaadin Directory, you must define a custom widgetset and compile it. The Vaadin Core Plugin provides a Gant Script for the compilation task.
 
 As an example we will compile the [CKEditor wrapper for Vaadin](https://vaadin.com/directory#addon/ckeditor-wrapper-for-vaadin:vaadin) Add-On.
