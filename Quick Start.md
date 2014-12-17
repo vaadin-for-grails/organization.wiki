@@ -12,6 +12,16 @@ Add the following lines to your `BuildConfig.groovy`:
         compile "com.github.vaadin-for-grails:vaadin-builders:1.0-SNAPSHOT"
     }
 
+Now run `grails compile`. This will download and install the plugins.
+A file called `VaadinConfig.groovy` will automatically be created if it doesn't exist:
 
+    vaadin {
+        mappings {
+            "/vaadin" {
+                ui = "default"
+                theme = "valo"
+            }
+        }
+    }
 
 
