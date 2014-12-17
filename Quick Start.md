@@ -8,9 +8,9 @@ Add the following lines to your `BuildConfig.groovy`:
     }
 
     plugins {
+        compile "com.github.vaadin-for-grails:vaadin-core:2.1-SNAPSHOT"
         compile "com.github.vaadin-for-grails:vaadin-builders:1.0-SNAPSHOT"
     }
-
 
 
 
