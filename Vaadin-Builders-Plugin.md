@@ -1,5 +1,13 @@
 The Vaadin Builders Plugin provides classes for easily build Vaadin component trees using the Groovy Builder syntax.
 
+## Setup
+This Plugin depends on [[Vaadin Core Plugin]].
+
+Add the following lines to your `BuildConfig.groovy`.
+    plugins {
+        compile "com.github.vaadin-for-grails:vaadin-builders:1.0-SNAPSHOT"
+    }
+
 ![](https://github.com/vaadin-for-grails/grails-vaadin-builders-plugin/raw/master/grails-vaadin7-builders-demo/screenshots/demo1.jpg?raw=true)
 
 ```
