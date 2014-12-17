@@ -18,13 +18,23 @@ A file called `VaadinConfig.groovy` will automatically be created if it doesn't 
     vaadin {
         mappings {
             "/vaadin" {
-                ui = "some"
+                ui = "default"
                 theme = "valo"
             }
         }
     }
 
-### Create an UI
+### Create a View Class
+
+    @VaadinView
+    class SomeView extends CustomComponent implements View {
+    
+        @Override
+        void enter(ViewChangeListener.ViewChangeEvent viewChangeEvent) {
+            compositionRoot = new Label(value: "Hello World!", styleName: "h1")
+        }
+    }
+
 
 ### Run the Grails (Vaadin) App
 Run the grails app with `grails run-app` and go to:
