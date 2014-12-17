@@ -31,7 +31,7 @@ A file called `VaadinConfig.groovy` will automatically be created if it doesn't 
     
         @Override
         void enter(ViewChangeListener.ViewChangeEvent viewChangeEvent) {
-            compositionRoot = new Label(value: "Hello World!", styleName: "h1")
+            compositionRoot = new Label(value: "Hello World!")
         }
     }
 
