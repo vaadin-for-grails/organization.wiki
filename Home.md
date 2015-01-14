@@ -1,8 +1,6 @@
 # Vaadin for Grails
 Vaadin for Grails is a collection of Grails Plugins which allows building Web Applications in record time.
 
-[[plugins.png]]
-
 ## Features
 * Minimal setup required
 * Central config file
