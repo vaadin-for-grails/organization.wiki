@@ -1,3 +1,3 @@
-The Plugin uses plain [Vaadin](https://vaadin.com) classes, but made simpler by following the coding by convention paradigm. UIs and Views for example are accessible via the [Grails Artefact API](https://grails.org/Developer+-+Artefact+API). 
+Manage your UI and View classes [Vaadin](https://vaadin.com) classes in one simple File.
 
 [[uis_and_views.png]]
