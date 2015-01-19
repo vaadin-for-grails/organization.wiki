@@ -10,6 +10,6 @@ Type: `Grails`
 Command line: `run-app --debug-fork`
 
 ## Debug configuration
-Use defaults!
+Type: `Remote`
 
 Start debugging!
