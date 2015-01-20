@@ -18,15 +18,16 @@ A file called `VaadinConfig.groovy` will automatically be created if it doesn't 
     vaadin {
         mappings {
             "/vaadin" {
-                ui = "default"
+                ui = com.vaadin.grails.ui.DefaultUI
                 theme = "valo"
+
+                fragments {}
             }
         }
     }
 
 ### Create a View Class
 
-    @VaadinView
     class SomeView extends CustomComponent implements View {
     
         @Override
@@ -39,12 +40,12 @@ A file called `VaadinConfig.groovy` will automatically be created if it doesn't 
 Add a `fragments` section to your UI mapping:
 
     "/vaadin" {
-        ui = "default"
+        ui = com.vaadin.grails.ui.DefaultUI
         theme = "valo"
 
         fragments {
             "index" {
-                view = "some"
+                view = SomeView
             }
         }
 
