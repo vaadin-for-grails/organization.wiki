@@ -7,6 +7,7 @@ You need a run and a debug configuration.
 
 ## Run configuration
 Type: `Grails`
+
 Command line: `run-app --debug-fork`
 
 ## Debug configuration
