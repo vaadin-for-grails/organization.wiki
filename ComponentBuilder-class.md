@@ -1,6 +1,6 @@
 # The ComponentBuilder class
 
-Build Vaadin component trees using Groovy builders.
+Build Vaadin component trees using [Groovy Builders](http://groovy.codehaus.org/Builders).
 
 # Usage
 Create a simple builder
