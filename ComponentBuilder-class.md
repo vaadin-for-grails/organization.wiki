@@ -6,6 +6,8 @@ Build Vaadin component trees using Groovy builders.
 Create a simple builder
 
     def builder = new ComponentBuilder()
+    // or 
+    Vaadin.build {...}
 
 ## Basics
 Create components by using the property name representation of any Vaadin component
@@ -104,4 +106,3 @@ If you register more than one field group you've to reference it explicitly.
             }
         }
     }
-
