@@ -1,4 +1,4 @@
-# ComponentBuilder class
+# The ComponentBuilder class
 
 Build Vaadin component trees using Groovy builders.
 
