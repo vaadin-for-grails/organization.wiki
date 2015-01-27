@@ -48,7 +48,7 @@ Create your [View](https://vaadin.com/book/-/page/advanced.navigator.html) class
         void enter(ViewChangeListener.ViewChangeEvent event) { }
     }
 
- 
+Map your View to an URI by adding the following lines to your VaadinConfig.groovy.
  
     mapping {
     
