@@ -36,7 +36,7 @@ A file called `VaadinConfig.groovy` will automatically be created if it doesn't 
         }
     }
 
-### Map a URI fragment to your View
+### Map an URI fragment to your View
 Add a `fragments` section to your UI mapping:
 
     "/vaadin" {
