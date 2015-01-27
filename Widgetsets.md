@@ -20,10 +20,9 @@ Finally assign your custom Widgetset to an UI in `VaadinConfig.groovy`:
 
     mappings {
         "/vaadin" {
-            ui = "default"
+            ui = com.vaadin.grails.ui.DefaultUI
             widgetset = "com.mycompany.widgetset"
         }
     }
 
 Done. Now you can use the `CKEditorTextField` anywhere in your code.
-

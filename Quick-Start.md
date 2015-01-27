@@ -1,6 +1,6 @@
 If you're new to Grails, have a look at [Quick Start](https://grails.org/Quick+Start) for Grails first!
 
-### Install the Plugins
+### Install the Vaadin Core Plugin
 Add the following lines to your `BuildConfig.groovy`:
 
     repositories {
@@ -8,7 +8,7 @@ Add the following lines to your `BuildConfig.groovy`:
     }
 
     plugins {
-        compile "com.github.vaadin-for-grails:vaadin-core:2.5-SNAPSHOT"
+        compile "com.github.vaadin-for-grails:vaadin-core:1.0-SNAPSHOT"
     }
 
 Now run `grails compile`. This will download and install the plugins.
@@ -18,15 +18,16 @@ A file called `VaadinConfig.groovy` will automatically be created if it doesn't 
     vaadin {
         mappings {
             "/vaadin" {
-                ui = "default"
+                ui = com.vaadin.grails.ui.DefaultUI
                 theme = "valo"
+
+                fragments {}
             }
         }
     }
 
 ### Create a View Class
 
-    @VaadinView
     class SomeView extends CustomComponent implements View {
     
         @Override
@@ -39,12 +40,12 @@ A file called `VaadinConfig.groovy` will automatically be created if it doesn't 
 Add a `fragments` section to your UI mapping:
 
     "/vaadin" {
-        ui = "default"
+        ui = com.vaadin.grails.ui.DefaultUI
         theme = "valo"
 
         fragments {
             "index" {
-                view = "some"
+                view = SomeView
             }
         }
 
