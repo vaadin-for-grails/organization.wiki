@@ -1,6 +1,6 @@
 # Woking with the UI scope
 
-When you have a lot of views with some common components, for example a sidebar, it's a good idea to store a single instance of component in the UI scope.
+When you have a lot of views with some common components, for example a sidebar, it's a good idea to store a single instance of your component in the UI scope.
 
 
     class Sidebar extends CustomComponent {
