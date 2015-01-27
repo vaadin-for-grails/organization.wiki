@@ -1,5 +1,5 @@
 # Working with Themes
-Create a new theme, e.g. `carnival` by running the following command.
+Create a new theme, e.g. `carnival`, by running the following command.
 
     grails vaadin-create-theme carnival
 
