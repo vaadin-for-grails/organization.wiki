@@ -17,3 +17,4 @@ Vaadin for Grails is a collection of Grails Plugins which allows building Web Ap
 * [[Debugging]] with IntelliJ
 * Build UIs, View and complex Components using the [[ComponentBuilder class]]
 * [[The UI Scope]]
+* [[Working with Themes]]
