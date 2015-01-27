@@ -48,7 +48,8 @@ Create your [View](https://vaadin.com/book/-/page/advanced.navigator.html) class
         void enter(ViewChangeListener.ViewChangeEvent event) { }
     }
 
-
+ 
+ 
     mapping {
     
         "/app" {
