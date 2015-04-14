@@ -8,7 +8,7 @@ A new folder with the name of your theme will be created: `web-app/VAADIN/themes
 
     @import "../valo/valo";
 
-    .$themeName {
+    .carnival {
       @include valo;
     }
 
